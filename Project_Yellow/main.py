@@ -9,3 +9,6 @@ response = requests.get(url)
 
 print(response.status_code)
 print(response.json())
+
+response = requests.get("https://api.github.com/rate_limit")
+print(response.json())
